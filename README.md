@@ -72,6 +72,18 @@ console.log(gitSource("git@github.com:IonicaBizau/git-url-parse.git"));
 //   full_name: 'IonicaBizau/git-url-parse' }
 ```
 
+## :memo: Documentation
+
+### `withSshGitSuffix(parsed)` <sup><small><kbd>function</kbd></small></sup>
+
+Makes the ssh stringification of shorthand sources end in `.git` (e.g. `git@github.com:owner/repo.git`), while keeping the http(s) urls without the suffix.
+
+#### Params
+- **GitUrl** `parsed`: The parsed url object.
+
+#### Return
+- **GitUrl** The same object.
+
 ## :question: Get Help
 
 There are a few ways to get help:
